@@ -1,0 +1,8 @@
+<resources>
+    <style name="Theme.ChronoPro" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="android:statusBarColor">#0F172A</item>
+        <item name="android:navigationBarColor">#F8FAFC</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:windowBackground">#F8FAFC</item>
+    </style>
+</resources>
